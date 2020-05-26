@@ -1,8 +1,7 @@
-![](https://caelumproject.io/assets/images/caelum-200x200.png)
-<br>
-Hello!
+How to start with Caelum.
 
-Welcome to Caelum Wiki.
+# Caelum Wallet
+You can use any native Ethereum address to store your coins.
 
 # Adding your Caelum/Ethereum wallet to Metamask
 In metamask connect to Ethereum network.<br>
