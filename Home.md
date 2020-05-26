@@ -1,4 +1,4 @@
-https://caelumproject.io/assets/images/caelum-200x200.png
+![](https://caelumproject.io/assets/images/caelum-200x200.png)
 
 Welcome to the Caelum wiki!
 
